@@ -1,0 +1,6 @@
+Faculty Name: Dr. Prakash Kumar Sarangi
+Department: CSE (AI & ML)
+Designation: Associate Professor
+Research Areas: Natural Language Processing, Machine Learning
+Projects: Chatbot Development
+Keywords: NLP, Chatbot, Text Mining

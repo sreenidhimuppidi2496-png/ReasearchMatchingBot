@@ -1,0 +1,6 @@
+Faculty Name: Dr. Tanusree Dutta
+Department: CSE (AI & ML)
+Designation: Assistant Professor
+Research Areas: Machine Learning, Data Science
+Projects: Student Performance Prediction
+Keywords: ML, Data Science

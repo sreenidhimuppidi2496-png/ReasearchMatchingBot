@@ -1,0 +1,6 @@
+Faculty Name: Dr. Ramachandro Majji
+Department: CSE (AI & ML)
+Designation: Associate Professor
+Research Areas: Cyber Security, Blockchain, Network Security
+Projects: Secure Blockchain Applications
+Keywords: Cyber Security, Blockchain

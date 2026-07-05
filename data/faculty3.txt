@@ -1,0 +1,6 @@
+Faculty Name: Dr. V. Venkata Appaji
+Department: CSE (AI & ML)
+Designation: Professor
+Research Areas: Cloud Computing, Artificial Intelligence, Distributed Systems
+Projects: Cloud-based AI Applications
+Keywords: Cloud, AI, Distributed Systems

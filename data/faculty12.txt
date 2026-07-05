@@ -1,0 +1,6 @@
+Faculty Name: Dr. Gagandeep Arora
+Department: Artificial Intelligence & Machine Learning
+Designation: Professor & HOD
+Research Areas: Machine Learning, Data Science, AI
+Projects: AI Research Platform
+Keywords: ML, AI, Data Science

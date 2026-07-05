@@ -1,0 +1,6 @@
+Faculty Name: Mr. Abhishek Dixit
+Department: CSE (AI & ML)
+Designation: Associate Professor
+Research Areas: Internet of Things, Embedded Systems
+Projects: Smart Campus using IoT
+Keywords: IoT, Sensors, Embedded

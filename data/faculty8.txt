@@ -1,0 +1,6 @@
+Faculty Name: Dr. P. Pavan Kumar
+Department: CSE (AI & ML)
+Designation: Associate Professor
+Research Areas: Artificial Intelligence, Data Analytics
+Projects: Predictive Analytics
+Keywords: AI, Data Analytics

@@ -1,0 +1,6 @@
+Faculty Name: Dr. M. A. Jabbar
+Department: CSE (AI & ML)
+Designation: Professor & HOD
+Research Areas: Artificial Intelligence, Machine Learning, Data Science, Deep Learning
+Projects: AI-based Decision Support Systems
+Keywords: AI, ML, Deep Learning, Data Science

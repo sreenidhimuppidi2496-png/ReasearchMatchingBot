@@ -1,0 +1,6 @@
+Faculty Name: Dr. R. Karthikeyan
+Department: CSE (AI & ML)
+Designation: Professor
+Research Areas: Machine Learning, Data Mining, Big Data Analytics
+Projects: Intelligent Data Analytics
+Keywords: ML, Data Mining, Big Data

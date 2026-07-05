@@ -1,0 +1,6 @@
+Faculty Name: Mr. M. Rama Chandra Rao
+Department: CSE (AI & ML)
+Designation: Assistant Professor
+Research Areas: Python Programming, Artificial Intelligence
+Projects: AI Laboratory Automation
+Keywords: Python, AI
